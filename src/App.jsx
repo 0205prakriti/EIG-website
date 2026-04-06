@@ -1,0 +1,28 @@
+import React from "react";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import Hero from "./components/Hero";
+import About from "./pages/About";
+import Projects from "./pages/Projects";
+import Startups from "./pages/Startups";
+import Events from "./pages/Events";
+import Join from "./pages/Join";
+import Contact from "./pages/Contact";
+
+function App() {
+  return (
+    <div className="font-sans">
+      <Navbar />
+      <Hero />
+      <About />
+      <Projects />
+      <Startups />
+      <Events />
+      <Join />
+      <Contact />
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
