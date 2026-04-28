@@ -7,7 +7,7 @@ import Projects from "./pages/Projects";
 import Startups from "./pages/Startups";
 import Events from "./pages/Events";
 import Join from "./pages/Join";
-import Contact from "./pages/Contact";
+import Contact from "./pages/Contacts";
 
 function App() {
   return (

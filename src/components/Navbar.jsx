@@ -1,10 +1,11 @@
 import React from "react";
-import logo from "../assets/logo.png";
 
 export default function Navbar() {
   return (
     <nav className="bg-white shadow-md px-6 py-4 flex justify-between items-center">
-      <img src={logo} alt="EIG Logo" className="h-12" />
+      <a href="#home" className="text-xl font-bold tracking-wide text-blue-700">
+        EIG TXSTATE
+      </a>
       <ul className="flex space-x-6 font-medium">
         {[
           "Home",
