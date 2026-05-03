@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #501214;
+  --color-brand-muted: #6b1a20;
+  --color-brand-soft: #f8edee;
+  --color-accent: #c9a227;
+  --color-accent-hover: #b89220;
+  --color-surface: #faf8f6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-stone-50 text-stone-900 antialiased;
+  }
+}

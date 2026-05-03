@@ -11,15 +11,17 @@ import Contact from "./pages/Contacts";
 
 function App() {
   return (
-    <div className="font-sans">
+    <div className="min-h-screen font-sans text-stone-900">
       <Navbar />
-      <Hero />
-      <About />
-      <Projects />
-      <Startups />
-      <Events />
-      <Join />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Projects />
+        <Startups />
+        <Events />
+        <Join />
+        <Contact />
+      </main>
       <Footer />
     </div>
   );

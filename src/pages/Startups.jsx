@@ -17,19 +17,30 @@ export default function Startups() {
   ];
 
   return (
-    <section id="startups" className="py-20 px-6 bg-gray-50">
-      <div className="max-w-5xl mx-auto">
-        <h2 className="text-3xl font-bold mb-6 text-center">Startups</h2>
-        <p className="text-center text-lg mb-10">
-          EIG supports member-led ventures from concept to execution through
-          collaboration, accountability, and practical experimentation.
-        </p>
-        <div className="grid md:grid-cols-3 gap-6">
-          {startups.map((startup) => (
-            <div key={startup.name} className="bg-white border rounded-lg p-6 shadow-sm">
-              <h3 className="font-semibold text-xl mb-3">{startup.name}</h3>
-              <p>{startup.focus}</p>
-            </div>
+    <section id="startups" className="px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+      <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-2xl text-center">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand">Ventures</p>
+          <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-stone-900 sm:text-4xl">
+            Startups
+          </h2>
+          <p className="mt-4 text-lg text-stone-600">
+            Member-led ventures from concept to execution — through collaboration, accountability, and
+            practical experimentation.
+          </p>
+        </div>
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
+          {startups.map((startup, i) => (
+            <article
+              key={startup.name}
+              className="relative flex flex-col rounded-2xl border border-stone-200 bg-white p-7 shadow-sm ring-1 ring-black/[0.03] transition hover:border-brand/25 hover:shadow-md"
+            >
+              <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-brand text-sm font-bold text-white">
+                {i + 1}
+              </span>
+              <h3 className="text-lg font-bold text-stone-900">{startup.name}</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-stone-600">{startup.focus}</p>
+            </article>
           ))}
         </div>
       </div>
